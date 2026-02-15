@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang = "en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee shop</title>
+    <!-- line for icon web-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />   
+    <!--lint for google font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap" rel="stylesheet">
+    <!-- like to scc -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo"></a>
+             <i class="fa-solid fa-mug-hot logo-icon"></i>
+             <div class="logo-text">Latte<span> Nest</span></div>
+            </a>
+
+            <nav> 
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#">Locations</a></li>
+                    <li><a href="#">Contact</a></li>
+                  </ul>
+            </nav>
+
+            <div class="nav-buttons">
+                <a href="#" class="btn btn-secondary">Sign In</a>
+                <a href="#" class="btn btn-primary">Order online</a>
+            </div>  
+        </div>
+    </header>
+    
+    <!-- hero section-->
+    <section class="hero">
+        <div class = "container">
+            <div class="hero-content">
+                <div class="hero-subtitle">
+                    <i class="fa-solid fa-seedling"></i>
+                    Ethically sourced Beans
+                </div>
+                <h1 class="hero-title">Artisan coffee <br><span>Awaken your senses - one cup at a time</span></h1> 
+                <p class="hero-text">Rich aroma, bold flavor, and perfectly roasted beans come together to create coffee worth slowing down for. Every brew delivers depth, balance, and a smooth finish in every sip.</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">Explore Our Blends</a>
+                    <a href="#" class="btn btn-secondary">Visit Our Cafe</a>
+                </div>
+            </div>
+            <img src="4.jpg" alt="Coffee beans" width="370px">
+        </div>
+    </section>
+
+    <!-- link to javaScript-->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">Our Selection</div>
+                <h2 class="section-title">Signature coffee Blends</h2>
+                <p class="section-desc">Each batch is carefully roasted to highlight the unqiue characheristics of the beans.</p>
+            </div>
+
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="americano.jpg" alt="Americano">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-tag">BESTSELLER </div>                        
+                        <h3 class="product-title">Americano </h3>
+                        <p class="product-desc">Rich and bold, with a smooth finish.</p>
+                        <div class="product-footer">
+                            <div class="product-price">$3.50</div>
+                            <div class="rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="matcha.jpg" alt="Matcha Latte">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-tag">NEW</div>
+                        <h3 class="product-title">Matcha Latte</h3>
+                        <p class="product-desc">Creamy and smooth, with a vibrant green color.</p>
+                        <div class="product-footer">
+                            <div class="product-price">$4.00</div>
+                            <div class="rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div> 
+
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="5.jpg" alt="Ice Latte">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Ice Latte</h3>
+                        <p class="product-desc">Refreshing and creamy, perfect for hot days.</p>
+                        <div class="product-footer">
+                            <div class="product-price">$4.50</div>
+                            <div class="rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div> 
+    </section>
+
+<!-- footer -->
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>About Latte Nest</h3>
+                <p style="color: var(--coffee-light); margin-bottom: 20px;">Artisan coffee roasters dedicated to quality, sustainability, and the perfect cup.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Quick links</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Coffee Blends</a></li>
+                    <li><a href="#">Brewing Guides</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                    <li><a href="#">Wholesale</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <ul class="footer-links">
+                    <li><i class="fa-solid fa-location-dot"></i> 123 coffee lane, Portland, PR</li>
+                    <li><i class="fa-solid fa-phone"></i> (555) 123-4567</li>
+                    <li><i class="fa-solid fa-envelope"></i> latte.nest@coffee.com</li>
+                    <li><i class="fa-regular fa-clock"></i> Mon-Sat: 7:00 AM - 8:00 PM</li> 
+                </ul>
+            </div>   
+        </div>
+    </div>
+    <div class="copyright">
+        &copy; 2024 Latte Nest. All rights reserved.
+    </div>   
+</footer>
+
+    
+    <!--link to js-->
+     <script src="script.js"></script>
+</body>
+</html>
+
